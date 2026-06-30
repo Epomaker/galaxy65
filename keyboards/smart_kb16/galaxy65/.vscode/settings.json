@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "mk01.h": "c",
+        "mpad.h": "c",
+        "smart_ble.h": "c"
+    }
+}
